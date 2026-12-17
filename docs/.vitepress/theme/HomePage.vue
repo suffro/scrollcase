@@ -114,7 +114,10 @@ const capabilities = [
               <span>GitHub</span>
             </a>
           </div>
-
+          <br>
+<a href="https://www.npmjs.com/package/scrollcase">
+  <img src="https://img.shields.io/npm/dw/scrollcase?logo=npm&label=weekly%20downloads:&color=black&labelColor=black&logoColor=f5b70b" alt="npm weekly downloads">
+</a>
           <p class="trust">Licence: Apache-2.0</p>
         </div>
 
