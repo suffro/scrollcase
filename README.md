@@ -7,11 +7,11 @@
   
 ### Pack entire environments as self-contained boxes
 
+[![npm weekly downloads](https://img.shields.io/npm/dw/scrollcase?logo=npm&label=weekly%20downloads)](https://www.npmjs.com/package/scrollcase)
+
 </span>
 
 <br>
-
----
 
 ## The main concept
 
